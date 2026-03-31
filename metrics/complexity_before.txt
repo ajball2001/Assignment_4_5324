@@ -1,0 +1,6 @@
+original/shopping_cart.py
+    M 7:4 ShoppingCart.add_item - C (13)
+    M 52:4 ShoppingCart.calculate_total - B (7)
+    M 80:4 ShoppingCart.checkout - C (11)
+
+Average complexity: C (8.33)

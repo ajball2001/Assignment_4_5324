@@ -1,0 +1,36 @@
+refactored/models.py
+    M 13:4 Product.has_sufficient_stock - A (1)
+    M 22:4 CartItem.get_subtotal - A (1)
+refactored/exceptions.py
+    (no executable blocks)
+refactored/repositories.py
+    M 13:4 ProductRepository.find_by_id - A (1)
+    M 18:4 ProductRepository.update_stock - A (1)
+    M 23:4 ProductRepository._map_to_product - A (1)
+    M 31:4 UserRepository.find_by_id - A (1)
+    M 39:4 OrderRepository.create - A (1)
+refactored/discount_calculator.py
+    M 30:4 DiscountCalculator.get_unit_price - A (3)
+    M 39:4 DiscountCalculator.apply_promo_code - A (1)
+    M 44:4 DiscountCalculator.apply_tax - A (1)
+    M 48:4 DiscountCalculator.apply_shipping - A (2)
+    M 54:4 DiscountCalculator.calculate_grand_total - A (1)
+refactored/payment_processor.py
+    M 40:4 PaymentStrategyFactory.create - A (2)
+    M 51:4 PaymentProcessor.process - A (2)
+refactored/notification_service.py
+    M 11:4 NotificationService.notify_item_added - A (1)
+    M 18:4 NotificationService.notify_order_confirmed - A (1)
+refactored/shopping_cart.py
+    M 32:4 ShoppingCart.add_item - A (1)
+    M 41:4 ShoppingCart.get_subtotal - A (1)
+    M 45:4 ShoppingCart.clear - A (1)
+    M 49:4 ShoppingCart.is_empty - A (1)
+    M 59:4 ShoppingCart._get_product_or_raise - A (2)
+    M 65:4 ShoppingCart._validate_stock - A (2)
+refactored/order_service.py
+    M 21:4 OrderService.checkout - A (1)
+    M 35:4 OrderService._process_payment - A (1)
+    M 40:4 OrderService._decrement_stock - A (1)
+
+Average complexity: A (2.10)

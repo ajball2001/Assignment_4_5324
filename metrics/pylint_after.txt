@@ -1,0 +1,15 @@
+************* Module refactored.models
+refactored/models.py:1:0: C0301: Line too long (82/79) (line-too-long)
+************* Module refactored.repositories
+refactored/repositories.py:1:0: C0301: Line too long (81/79) (line-too-long)
+************* Module refactored.discount_calculator
+refactored/discount_calculator.py:1:0: C0301: Line too long (80/79) (line-too-long)
+************* Module refactored.payment_processor
+refactored/payment_processor.py:1:0: C0301: Line too long (80/79) (line-too-long)
+************* Module refactored.shopping_cart
+refactored/shopping_cart.py:1:0: C0301: Line too long (81/79) (line-too-long)
+************* Module refactored.order_service
+refactored/order_service.py:1:0: C0301: Line too long (80/79) (line-too-long)
+
+-------------------------------------------------------------------
+Your code has been rated at 8.60/10 (previous run: 2.80/10, +5.80)
